@@ -1,9 +1,9 @@
-Welcome to the sodapress wiki!
+# Welcome to the sodapress wiki!
 
 to do:
-contact form
-mvc rewrite
-admin panel
-using pdo
-authorization
+1. contact form
+1. mvc rewrite
+1. admin panel
+1. using pdo
+1. authorization
 
